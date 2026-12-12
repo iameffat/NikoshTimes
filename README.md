@@ -1,4 +1,4 @@
-## Why NikoshTimes? (কেন এই ফন্ট?)
+## Why NikoshTimes?
 
 In Bangladesh government offices, universities, and corporate documentation, **Nikosh** is the official standard for Unicode Bangla and **Times New Roman** is the standard for English. However, original `Nikosh.ttf` bundles oversized DejaVu Serif glyphs for Latin characters, forcing writers to manually switch fonts every time an English word, memo number, date, or acronym appears inside a Bangla document.
 
@@ -8,7 +8,7 @@ In Bangladesh government offices, universities, and corporate documentation, **N
 
 ---
 
-## Visual Preview (ভিজ্যুয়াল প্রিভিউ)
+## Visual Preview
 
 ### Original Nikosh vs. NikoshTimes
 ![Original Nikosh vs NikoshTimes Comparison](images/preview.png)
